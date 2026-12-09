@@ -1,16 +1,16 @@
-# İsviçre Rotam — Özel Alan Adı Kurulum Notları
+# Vialta — Özel Alan Adı Kurulum Notları
 
-Hedef web adresi: https://isvicrerotam.com
+Hedef web adresi: https://vialta.ch
 
-Bu dosya kurulum yönergesidir; `CNAME` şu anda tasarım dalında hazırdır. Canlı site `main` dalından yayınlandığı için bu dal birleştirilmeden ve GitHub Pages / DNS işlemleri yapılmadan alan adı aktif olmaz.
+Bu dosya kurulum yönergesidir; `CNAME` yeni alan adı için hazırlanmıştır. Canlı site `main` dalından yayınlandığı için bu dal birleştirilmeden ve GitHub Pages / DNS işlemleri yapılmadan alan adı aktif olmaz.
 
 ## 1. GitHub Pages
 
 Depo: https://github.com/bulentimat-ai/isvicre-rotam-website
 
-GitHub → Settings → Pages → Custom domain → `isvicrerotam.com` → Save.
+GitHub → Settings → Pages → Custom domain → `vialta.ch` → Save.
 
-Github Pages kaynağı `main` dalı kök dizinidir. Tasarım onaylandıktan sonra bu dalın birleştirilmesi gerekir. GitHub'ın eklediği veya güncellediği `CNAME` değerinin tam olarak `isvicrerotam.com` olduğundan emin olun.
+Github Pages kaynağı `main` dalı kök dizinidir. GitHub'ın eklediği veya güncellediği `CNAME` değerinin tam olarak `vialta.ch` olduğundan emin olun.
 
 ## 2. Alan adı DNS kayıtları
 
@@ -31,13 +31,13 @@ Opsiyonel IPv6 kayıtları (A kayıtlarını değiştirmeden eklenebilir):
 - AAAA @ → 2606:50c0:8002::153
 - AAAA @ → 2606:50c0:8003::153
 
-DNS üzerinde çakışan varsayılan/parked A kayıtlarını dikkatle kontrol edin. Wildcard (`*`) kullanmayın. `www` CNAME hedefini bir alt dizine veya `isvicrerotam.com` adresine değil, doğrudan `bulentimat-ai.github.io` adresine yönlendirin.
+DNS üzerinde çakışan varsayılan/parked A kayıtlarını dikkatle kontrol edin. Wildcard (`*`) kullanmayın. `www` CNAME hedefini bir alt dizine veya `vialta.ch` adresine değil, doğrudan `bulentimat-ai.github.io` adresine yönlendirin.
 
 ## 3. HTTPS ve doğrulama
 
 - DNS kayıtları doğru çözümlendiğinde GitHub → Settings → Pages → Enforce HTTPS.
-- `https://isvicrerotam.com/`, `/gizlilik/`, `/destek/`, `/hakkinda/` adreslerini ayrı ayrı test edin.
-- `https://www.isvicrerotam.com` yönlendirmesini ve HTTPS sertifikasını test edin.
+- `https://vialta.ch/`, `/gizlilik/`, `/destek/`, `/hakkinda/` adreslerini ayrı ayrı test edin.
+- `https://www.vialta.ch` yönlendirmesini ve HTTPS sertifikasını test edin.
 - Eski GitHub Pages bağlantıları çalışmaya devam ediyor / yönlendiriliyor mu kontrol edin.
 - DNS değişikliklerinin yayılması 24 saate kadar sürebilir.
 
@@ -56,3 +56,5 @@ DNS üzerinde var olan ve e-posta için kullanılan MX/TXT kayıtlarını deği�
 
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
 - https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https
+
+**Geçiş notu:** iOS adı Vialta, alt başlığı Swiss Alpine Routes. Android önceki mağaza adını kullanabilir. Eski e-posta adresleri yeni posta kutuları doğrulanana kadar korunmuştur. Swizzonic DNS panelinden `vialta.ch` için kayıtları ayarlayın.

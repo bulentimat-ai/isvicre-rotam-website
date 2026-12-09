@@ -1,14 +1,14 @@
-# İsviçre Rotam — Web Sitesi
+# Vialta — Web Sitesi
 
-İsviçre Rotam iOS uygulamasının herkese açık destek ve gizlilik sitesi (statik HTML/CSS, GitHub Pages).
+Vialta (Swiss Alpine Routes) uygulamasının herkese açık destek ve gizlilik sitesi (statik HTML/CSS, GitHub Pages).
 
-## Özel alan adı (taslak — henüz canlıya alınmadı)
+## Özel alan adı (DNS ve HTTPS doğrulaması gerekli)
 
-- Hedef ana sayfa: https://isvicrerotam.com/
-- Hedef gizlilik: https://isvicrerotam.com/gizlilik/
-- Hedef destek: https://isvicrerotam.com/destek/
-- Hedef hakkında: https://isvicrerotam.com/hakkinda/
-- GitHub Pages: `Settings → Pages → Custom domain` alanına `isvicrerotam.com` yazılmalı.
+- Hedef ana sayfa: https://vialta.ch/
+- Hedef gizlilik: https://vialta.ch/gizlilik/
+- Hedef destek: https://vialta.ch/destek/
+- Hedef hakkında: https://vialta.ch/hakkinda/
+- GitHub Pages: `Settings → Pages → Custom domain` alanına `vialta.ch` yazılmalı.
 - DNS: `@` için GitHub Pages A kayıtları; `www` için `bulentimat-ai.github.io` CNAME.
 - Alan adı ve TLS/DNS doğrulanana kadar mevcut GitHub Pages adresi App Store Connect içinde değiştirilmemeli.
 
@@ -22,3 +22,5 @@ Bu depo yalnızca web sitesini içerir; uygulama kaynak kodu burada değildir.
 Site çerez, analitik, reklam veya harici komut dosyası kullanmaz.
 
 Yayın: GitHub Pages → `main` dalı, kök dizin (`/`).
+
+**Geçiş notu:** iOS adı Vialta, alt başlığı Swiss Alpine Routes. Android önceki mağaza adını kullanabilir. Eski e-posta adresleri yeni posta kutuları doğrulanana kadar korunmuştur. Swizzonic DNS panelinden `vialta.ch` için kayıtları ayarlayın.

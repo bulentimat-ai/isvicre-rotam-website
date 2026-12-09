@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vialta.ch/sitemap.xml
