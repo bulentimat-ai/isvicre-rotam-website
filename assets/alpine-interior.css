@@ -33,3 +33,7 @@ body.editorial-subpage{background:#f5fafc;color:#112c40}
 }
 .editorial-subpage .site-header .nav ul{width:auto;flex-wrap:nowrap}
 @media(max-width:1080px){.editorial-subpage .site-header .nav{display:none}}
+.editorial-subpage main .page .table-wrap{overflow-x:auto;margin:16px 0}
+.editorial-subpage main .page table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55}
+.editorial-subpage main .page th,.editorial-subpage main .page td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #d9e2e8;color:#4a6076}
+.editorial-subpage main .page th{background:#f1f5f7;color:#14334a}
