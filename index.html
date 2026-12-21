@@ -3,70 +3,359 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Swiss Alps, beautifully mapped. · Vialta</title>
-<meta name="description" content="Vialta — Swiss Alpine Routes. Swiss maps, route planning, navigation, 3D terrain, GPS and offline maps.">
-<meta name="theme-color" content="#0a1f2e">
+<title>Vialta · Swiss Alpine Routes: hiking, cycling and winter maps for Switzerland</title>
+<meta name="description" content="Vialta – Swiss Alpine Routes. Official hiking, cycling, MTB and winter routes, turn-by-turn navigation, 3D terrain, offline maps and live mountain conditions for Switzerland. No account, no ads, no analytics.">
+<meta name="theme-color" content="#0b1f1a">
+<meta name="color-scheme" content="light">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://vialta.ch/">
-<link rel="alternate" hreflang="en" href="https://vialta.ch/">
-<link rel="alternate" hreflang="tr" href="https://vialta.ch/tr/">
-<link rel="alternate" hreflang="x-default" href="https://vialta.ch/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vialta">
-<meta property="og:title" content="The Swiss Alps, beautifully mapped.">
-<meta property="og:description" content="Vialta — Swiss Alpine Routes. Swiss maps, route planning, navigation, 3D terrain, GPS and offline maps.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Vialta · The Swiss Alps, beautifully mapped.">
+<meta property="og:description" content="Official Swiss routes, turn-by-turn navigation, 3D terrain, offline maps and live mountain conditions in one calm, independent app.">
 <meta property="og:url" content="https://vialta.ch/">
-<meta property="og:image" content="https://vialta.ch/assets/hero-matterhorn-autumn.jpg">
+<meta property="og:image" content="https://vialta.ch/assets/img/og-vialta-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vialta app icon and the headline “The Swiss Alps, beautifully mapped.” over the Matterhorn">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/assets/vialta-app-icon.png">
-<link rel="apple-touch-icon" href="/assets/vialta-app-icon.png">
-<link rel="preload" as="image" href="/assets/hero-matterhorn-autumn.jpg">
-<link rel="stylesheet" href="/assets/alpine-editorial.css?v=20261123-gentian-layout">
-<link rel="stylesheet" href="/assets/release-2.4.1.css?v=20261209-gallery">
+<meta name="twitter:title" content="Vialta · The Swiss Alps, beautifully mapped.">
+<meta name="twitter:description" content="Official Swiss routes, navigation, 3D terrain, offline maps and mountain conditions.">
+<meta name="twitter:image" content="https://vialta.ch/assets/img/og-vialta-en.jpg">
+<meta name="apple-itunes-app" content="app-id=6836426455">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icons/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/icons/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/space-grotesk-bold.woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="/assets/img/hero-matterhorn-800.avif 800w, /assets/img/hero-matterhorn-1280.avif 1280w, /assets/img/hero-matterhorn-1920.avif 1920w, /assets/img/hero-matterhorn-2560.avif 2560w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="/assets/vialta.css?v=20261221">
+<script src="/assets/vialta.js?v=20261221" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Vialta",
+  "alternateName": "Swiss Alpine Routes",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "TravelApplication",
+  "url": "https://vialta.ch/",
+  "image": "https://vialta.ch/assets/img/icons/icon-512.png",
+  "description": "Official Swiss hiking, cycling, MTB and winter routes with navigation, 3D terrain, offline maps and mountain conditions.",
+  "inLanguage": ["en", "de", "fr", "it", "tr"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CHF" },
+  "author": { "@type": "Person", "name": "Bülent İmat" },
+  "sameAs": ["https://apps.apple.com/app/id6836426455", "https://play.google.com/store/apps/details?id=com.bulentimat.isvicrerotam"]
+}
+</script>
 </head>
-<body class="alpine-editorial">
+<body class="has-hero">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
  <div class="wrap header-inner">
-  <a class="brand" href="/" aria-label="Vialta — Home"><img src="/assets/vialta-app-icon.png" alt="" width="34" height="34"><span class="brand-title">Vialta</span></a>
-  <nav class="nav" aria-label="Main navigation"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="#features">Features</a></li><li><a href="#screens">App screens</a></li><li><a href="#safety">Safety</a></li><li><a href="/support/">Support</a></li><li><a href="/about/">About &amp; sources</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></nav>
+  <a class="brand" href="/" aria-label="Vialta — Home"><img src="/assets/img/icons/icon-128.webp" alt="" width="34" height="34">Vialta</a>
+  <nav class="nav" aria-label="Main navigation"><ul><li><a href="#features">Features</a></li><li><a href="#activities">Activities</a></li><li><a href="#safety">Safety</a></li><li><a href="#pro">Vialta Pro</a></li><li><a href="/support/">Support</a></li><li><a href="/about/">About &amp; sources</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
   <div class="header-tools">
-   <nav class="language-switch" aria-label="Select language"><a href="/" lang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="/tr/" lang="tr">TR</a></nav>
-   <details class="menu"><summary aria-label="Menu">Menu</summary><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="#features">Features</a></li><li><a href="#screens">App screens</a></li><li><a href="#safety">Safety</a></li><li><a href="/support/">Support</a></li><li><a href="/about/">About &amp; sources</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></details>
+   <a class="btn btn-primary btn-small header-cta" href="#download">Download</a>
+   <details class="menu"><summary>Menu</summary><ul><li><a href="#features">Features</a></li><li><a href="#activities">Activities</a></li><li><a href="#safety">Safety</a></li><li><a href="#pro">Vialta Pro</a></li><li><a href="/support/">Support</a></li><li><a href="/about/">About &amp; sources</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="#download">Download</a></li></ul></details>
   </div>
  </div>
 </header>
 <main id="main">
-<section class="hero scenic-hero" aria-labelledby="hero-title">
- <picture><img src="/assets/hero-matterhorn-autumn.jpg" sizes="100vw" width="3142" height="2234" alt="The Matterhorn mountain seen from above Zermatt, Switzerland" fetchpriority="high"></picture>
- <div class="wrap">
-  <div class="sar-brandline"><img src="/assets/vialta-app-icon.png" width="64" height="64" alt=""><p class="eyebrow">VIALTA · SWISS ALPINE ROUTES</p></div>
-  <h1 id="hero-title">The Swiss Alps, beautifully mapped.</h1>
-  <p class="lead">Explore Switzerland on foot, by bike or by public transport. Detailed maps, route planning, GPS, offline map areas, destination guides and mountain conditions in one independent app.</p>
-  <div class="badge-row"><a class="pill light" href="#features">Explore features</a><span class="pill ghost">iOS &amp; Android · English &amp; Turkish</span></div><div class="sar-downloads"><a class="sar-store" href="https://apps.apple.com/app/id6836426455" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> App Store</a><a class="sar-store" href="https://play.google.com/store/apps/details?id=com.bulentimat.isvicrerotam" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> Google Play</a></div><p class="sar-hero-note">Store availability and version rollout may vary by country and platform.</p>
+
+<section class="hero" aria-labelledby="hero-title">
+ <picture class="hero-media">
+  <source type="image/avif" srcset="/assets/img/hero-matterhorn-800.avif 800w, /assets/img/hero-matterhorn-1280.avif 1280w, /assets/img/hero-matterhorn-1920.avif 1920w, /assets/img/hero-matterhorn-2560.avif 2560w" sizes="100vw">
+  <source type="image/webp" srcset="/assets/img/hero-matterhorn-800.webp 800w, /assets/img/hero-matterhorn-1280.webp 1280w, /assets/img/hero-matterhorn-1920.webp 1920w, /assets/img/hero-matterhorn-2560.webp 2560w" sizes="100vw">
+  <img src="/assets/img/hero-matterhorn-1920.jpg" width="1920" height="1365" alt="The Matterhorn mountain seen from above Zermatt, Switzerland" fetchpriority="high" decoding="async">
+ </picture>
+ <div class="wrap hero-inner">
+  <div>
+   <p class="eyebrow" data-hero style="--i:0">Vialta · Swiss Alpine Routes</p>
+   <h1 id="hero-title" data-hero style="--i:1">The Swiss Alps, beautifully mapped.</h1>
+   <p class="lead" data-hero style="--i:2">Hike, ride, snowshoe or tour on skis across Switzerland. Official routes, turn-by-turn navigation, 3D terrain, offline maps and live mountain conditions in one calm, independent app.</p>
+   <div data-hero style="--i:3"><div class="store-row"><a class="store" href="https://apps.apple.com/app/id6836426455" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg><span><small>For iPhone</small><strong>App Store</strong></span><span class="visually-hidden"> (opens in a new tab)</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.bulentimat.isvicrerotam" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg><span><small>For Android</small><strong>Google Play</strong></span><span class="visually-hidden"> (opens in a new tab)</span></a></div></div>
+   <p class="hero-note" data-hero style="--i:4">Store availability and version rollout may vary by country and platform.</p>
+   <ul class="hero-meta" data-hero style="--i:5"><li>No account, no ads, no analytics</li><li>Safety features always free</li><li>English, Deutsch, Français, Italiano, Türkçe</li></ul>
+  </div>
+  <div class="hero-device"><div class="phone phone-lg"><picture><source type="image/avif" srcset="/assets/img/screens/map-summer-360.avif 360w, /assets/img/screens/map-summer-720.avif 720w" sizes="320px"><source type="image/webp" srcset="/assets/img/screens/map-summer-360.webp 360w, /assets/img/screens/map-summer-720.webp 720w" sizes="320px"><img src="/assets/img/screens/map-summer-720.webp" width="720" height="1564" alt="Vialta's main map of Switzerland with route clusters and the Summer activity panel: hiking, cycling, MTB, skating, accessible, canoe and canyoning" loading="lazy" decoding="async"></picture></div></div>
  </div>
  <p class="photo-credit">Photo: Matterhorn · Alps · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Autumn_Matterhorn.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></p>
 </section>
-<section id="features" class="sar-release" aria-labelledby="feature-heading"><div class="wrap"><p class="eyebrow">VIALTA · iOS 3.1</p><h2 id="feature-heading">Explore Switzerland from a new perspective</h2><p class="release-note">These are Vialta 3.1 iOS previews. Feature and release availability may vary by platform and store version.</p><div class="feature editorial-feature"><div class="feature-text"><p class="eyebrow">NAVIGATION</p><h2>Turn-by-turn navigation</h2><p class="section-lead">Vialta's iOS navigation preview shows upcoming turns and voice guidance. Availability depends on the installed store version.</p></div><figure><div class="phone"><img src="/assets/screens-vialta/01.png" alt="Turn-by-turn navigation" loading="lazy" decoding="async" width="1320" height="2868"></div></figure></div><div class="feature editorial-feature reverse"><div class="feature-text"><p class="eyebrow">3D TERRAIN</p><h2>See your route in three dimensions</h2><p class="section-lead">Explore planned or saved routes over Mapterhorn terrain. Change the tilt, rotate the view and adjust relief exaggeration.</p><ul><li>0°, 45° and 70° tilt; rotation and north reset.</li><li>Terrain based on swissALTI3D in Switzerland.</li><li>3D requires internet and a compatible device; the 2D map remains the main map.</li></ul></div><figure><div class="phone"><img src="/assets/screens-vialta/04.png" alt="See your route in three dimensions" loading="lazy" decoding="async" width="1320" height="2868"></div></figure></div><div class="feature editorial-feature"><div class="feature-text"><p class="eyebrow">ROUTE PLANNING</p><h2>From a street address to the summit</h2><p class="section-lead">Choose start, destination and via points using an address, house number, place or station.</p><ul><li>Hiking, cycling and MTB routing with distance, elevation and estimated duration.</li><li>WGS84 and LV95 coordinate search and map selection.</li><li>Keyboard-aware route planner.</li></ul></div><figure><div class="phone"><img src="/assets/screens-vialta/03.png" alt="From a street address to the summit" loading="lazy" decoding="async" width="1320" height="2868"></div></figure></div></div></section>
-<section class="sar-capabilities"><div class="wrap"><h2>Tools for every adventure</h2><p class="section-lead">From discovery and planning to mountain conditions and the journey home.</p><div class="grid cols-3"><article class="card"><h3>Swiss Top 100</h3><p>Lakes, peaks, waterfalls and towns with access information and webcam links where available. Photos on iOS; category artwork on Android in 2.4.1.</p></article><article class="card"><h3>Official route networks</h3><p>SchweizMobil hiking, cycling and MTB stages, with official data distinguished from community difficulty tags.</p></article><article class="card"><h3>GPS &amp; GPX</h3><p>Record activities, save routes and import or export GPX files. Location permission is optional.</p></article><article class="card"><h3>Offline maps</h3><p>Follow saved routes and record GPS in downloaded swisstopo areas. Outdoor maps and 3D need internet.</p></article><article class="card"><h3>Mountain conditions</h3><p>Elevation-aware forecasts, SLF avalanche bulletins, closures and official warnings.</p></article><article class="card"><h3>Public transport</h3><p>Plan outward and return journeys using train, bus and mountain transport connections.</p></article><article class="card"><h3>SOS &amp; safety</h3><p>112, 144 and 1414 emergency numbers, coordinates and location sharing; no automatic rescue dispatch.</p></article><article class="card"><h3>Personalise the map</h3><p>Light and dark themes; English and Light Mode for new installations, with optional map overlays.</p></article><article class="card"><h3>Transparent data</h3><p>Map ⓘ panel for sources and licences; missing and outdated data are clearly identified.</p></article></div><p class="sar-data"><a href="/data-sources/">All data sources and licences ↗</a></p></div></section>
-<section id="screens" class="gallery-section sar-screens" aria-labelledby="gallery"><div class="wrap"><h2 id="gallery">Inside Vialta</h2><p class="section-lead">Vialta 3.1 iOS previews · English</p><div class="shots" role="list"><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/01.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/01.png" alt="Turn-by-turn navigation" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Turn-by-turn navigation</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/02.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/02.png" alt="Voice guidance" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Voice guidance</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/03.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/03.png" alt="Route planner" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Route planner</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/04.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/04.png" alt="3D terrain" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>3D terrain</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/05.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/05.png" alt="Official routes" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Official routes</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/06.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/06.png" alt="Swiss Top 100" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Swiss Top 100</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/07.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/07.png" alt="Mountain safety" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Mountain safety</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/08.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/08.png" alt="Emergency help" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Emergency help</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/09.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/09.png" alt="Offline maps" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Offline maps</figcaption></figure><figure role="listitem"><div class="phone"><a href="/assets/screens-vialta/10.png" target="_blank" rel="noopener noreferrer"><img src="/assets/screens-vialta/10.png" alt="Privacy by design" loading="lazy" decoding="async" width="1320" height="2868"></a></div><figcaption>Privacy by design</figcaption></figure></div></div></section>
-<section class="safety" id="safety" aria-labelledby="safety-heading">
- <div class="wrap"><h2 id="safety-heading">The mountain changes. Stay informed.</h2><p class="section-lead">Weather, avalanche information, trail closures and transport plans are decision aids, not guarantees of safety.</p>
- <ul><li>Mountain forecasts, SLF avalanche reports and official closures may be delayed or incomplete.</li><li>SOS information includes Swiss emergency numbers and coordinates; your phone must have coverage to place a call.</li><li>Always consult current official sources and assess conditions on site.</li></ul><p><a href="/terms/">Terms ↗</a></p>
+
+<section class="facts" aria-label="Vialta in numbers">
+ <div class="wrap">
+  <dl class="facts-grid" data-reveal>
+   <div><dt>summer and winter activities</dt><dd>13</dd></div>
+   <div><dt>official hiking routes</dt><dd>1,300+</dd></div>
+   <div><dt>ski-touring routes</dt><dd>2,700+</dd></div>
+   <div><dt>base maps, swisstopo included</dt><dd>8</dd></div>
+  </dl>
+  <p class="sources-line" data-reveal>Built on open Swiss data from <strong>swisstopo</strong>, <strong>SchweizMobil</strong>, <strong>MeteoSwiss</strong>, <strong>SLF</strong> and <strong>Switzerland Tourism</strong>. <a href="/data-sources/">All data sources and licences</a></p>
  </div>
 </section>
-<section class="availability" aria-labelledby="availability-heading">
- <div class="wrap"><h2 id="availability-heading">Explore with confidence</h2><p class="section-lead">Vialta is the new iOS name, with Swiss Alpine Routes as its subtitle. Android may still use the earlier store name. The app supports English and Turkish. Check the iOS and Android listings below.</p><div class="sar-downloads"><a class="sar-store" href="https://apps.apple.com/app/id6836426455" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> App Store</a><a class="sar-store" href="https://play.google.com/store/apps/details?id=com.bulentimat.isvicrerotam" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> Google Play</a></div><p class="sar-availability-note">Store availability and version rollout may vary by country and platform.</p>
- <p><a href="/support/">Support &amp; FAQ</a> · <a href="/about/">Data sources &amp; credits</a> · <a href="/contact/">Contact</a></p>
+
+<section id="features" class="section" aria-labelledby="features-title">
+ <div class="wrap">
+  <div class="section-head" data-reveal>
+   <p class="eyebrow">Features</p>
+   <h2 id="features-title">Everything for a day in the mountains.</h2>
+   <p>From the first idea to the last train home: plan, navigate and check the conditions without switching apps.</p>
+  </div>
+  <div class="bento">
+   <article class="tile wide span-6" data-reveal>
+    <div class="tile-body">
+     <span class="kicker">Navigation</span>
+     <h3>Turn by turn, from the trailhead to the summit.</h3>
+     <p>Follow an official SchweizMobil route or your own plan, with clear turn prompts and an off-route warning when you leave the line.</p>
+     <ul>
+      <li>National, regional and local routes with stages, season and official walking time</li>
+      <li>Distance, ascent, descent and difficulty on every route page</li>
+      <li>Spoken turns, off-route warnings and arrival <span class="pro-tag" title="Part of Vialta Pro">PRO</span></li>
+      <li>Keeps recording with the screen locked, only while you record</li>
+     </ul>
+    </div>
+    <div class="tile-media pair"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/route-aletsch-360.avif 360w, /assets/img/screens/route-aletsch-720.avif 720w" sizes="(min-width: 760px) 200px, 45vw"><source type="image/webp" srcset="/assets/img/screens/route-aletsch-360.webp 360w, /assets/img/screens/route-aletsch-720.webp 720w" sizes="(min-width: 760px) 200px, 45vw"><img src="/assets/img/screens/route-aletsch-720.webp" width="720" height="1564" alt="Aletsch Panoramaweg route page: official SchweizMobil regional route, 30.4 km in 3 stages with total ascent and descent, and a Start navigation button" loading="lazy" decoding="async"></picture></div><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/route-tools-360.avif 360w, /assets/img/screens/route-tools-720.avif 720w" sizes="(min-width: 760px) 200px, 45vw"><source type="image/webp" srcset="/assets/img/screens/route-tools-360.webp 360w, /assets/img/screens/route-tools-720.webp 720w" sizes="(min-width: 760px) 200px, 45vw"><img src="/assets/img/screens/route-tools-720.webp" width="720" height="1564" alt="Route tools: download the map for offline use, export GPX, and the avalanche danger along the route from SLF" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile span-3" data-reveal style="--i:0">
+    <div class="tile-body">
+     <span class="kicker">3D terrain <span class="pro-tag" title="Part of Vialta Pro">PRO</span></span>
+     <h3>See the climb before you go.</h3>
+     <p>Tilt and turn the Alps in 3D, then let the camera fly along your route.</p>
+    </div>
+    <div class="tile-media"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/terrain-3d-360.avif 360w, /assets/img/screens/terrain-3d-720.avif 720w" sizes="(min-width: 760px) 260px, 230px"><source type="image/webp" srcset="/assets/img/screens/terrain-3d-360.webp 360w, /assets/img/screens/terrain-3d-720.webp 720w" sizes="(min-width: 760px) 260px, 230px"><img src="/assets/img/screens/terrain-3d-720.webp" width="720" height="1564" alt="3D view of the Aletsch region with Jungfrau, Mönch and Aletschhorn labelled and a route drawn in red, with a Fly along the route button" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile mist span-3" data-reveal style="--i:1">
+    <div class="tile-body">
+     <span class="kicker">Route planner</span>
+     <h3>From a street address to the summit.</h3>
+     <p>Tap two points or search a place. Vialta plans hiking, cycling and MTB routes with distance, ascent and your own walking time.</p>
+    </div>
+    <div class="tile-media"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/route-planner-360.avif 360w, /assets/img/screens/route-planner-720.avif 720w" sizes="(min-width: 760px) 260px, 230px"><source type="image/webp" srcset="/assets/img/screens/route-planner-360.webp 360w, /assets/img/screens/route-planner-720.webp 720w" sizes="(min-width: 760px) 260px, 230px"><img src="/assets/img/screens/route-planner-720.webp" width="720" height="1564" alt="Planned hike from Kandersteg to Berghaus am Oeschinensee: 4.69 km, 439 m ascent, 2 h 6 min, with a Start navigation button" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile span-2" data-reveal style="--i:0">
+    <div class="tile-body">
+     <span class="kicker">Trip planner <span class="pro-tag" title="Part of Vialta Pro">PRO</span></span>
+     <h3>Door to door by public transport.</h3>
+     <p>Set your pace, breaks and time outdoors. Vialta weighs the weather, sunset and the last connection home.</p>
+    </div>
+    <div class="tile-media"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/trip-settings-360.avif 360w, /assets/img/screens/trip-settings-720.avif 720w" sizes="(min-width: 760px) 220px, 230px"><source type="image/webp" srcset="/assets/img/screens/trip-settings-360.webp 360w, /assets/img/screens/trip-settings-720.webp 720w" sizes="(min-width: 760px) 220px, 230px"><img src="/assets/img/screens/trip-settings-720.webp" width="720" height="1564" alt="Journey settings: leave after 06:45, moderate pace, fastest connection, 30 minutes break, 180 minutes activity, with options for children, a dog, weather, returning before sunset and checking the last connection" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile span-2" data-reveal style="--i:1">
+    <div class="tile-body">
+     <span class="kicker">Offline maps</span>
+     <h3>No signal? Your map still works.</h3>
+     <p>Download the map around a route or any Swiss region before you leave the valley.</p>
+    </div>
+    <div class="tile-media"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/my-routes-360.avif 360w, /assets/img/screens/my-routes-720.avif 720w" sizes="(min-width: 760px) 220px, 230px"><source type="image/webp" srcset="/assets/img/screens/my-routes-360.webp 360w, /assets/img/screens/my-routes-720.webp 720w" sizes="(min-width: 760px) 220px, 230px"><img src="/assets/img/screens/my-routes-720.webp" width="720" height="1564" alt="My Routes: stored only on this device with no account, a Switzerland map of this year's activities and tabs for saved, planned, activities and trips" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile span-2" data-reveal style="--i:2">
+    <div class="tile-body">
+     <span class="kicker">Conditions</span>
+     <h3>Know the mountain before you set out.</h3>
+     <p>SLF avalanche bulletin, MeteoSwiss forecasts and measurements, radar and official closures, each with its source and time.</p>
+    </div>
+    <div class="tile-media"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/avalanche-360.avif 360w, /assets/img/screens/avalanche-720.avif 720w" sizes="(min-width: 760px) 220px, 230px"><source type="image/webp" srcset="/assets/img/screens/avalanche-360.webp 360w, /assets/img/screens/avalanche-720.webp 720w" sizes="(min-width: 760px) 220px, 230px"><img src="/assets/img/screens/avalanche-720.webp" width="720" height="1564" alt="Safety screen with the SLF avalanche bulletin for Melchtal: danger level 2, moderate, with avalanche problems and validity time" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile dusk span-3" data-reveal style="--i:0">
+    <div class="tile-body">
+     <span class="kicker">Horizon <span class="pro-tag" title="Part of Vialta Pro">PRO</span></span>
+     <h3>When does the sun reach you?</h3>
+     <p>Horizon reads the terrain around you to show the first and last direct sun, so a shaded valley is never a surprise.</p>
+    </div>
+    <div class="tile-media"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/horizon-360.avif 360w, /assets/img/screens/horizon-720.avif 720w" sizes="(min-width: 760px) 260px, 230px"><source type="image/webp" srcset="/assets/img/screens/horizon-360.webp 360w, /assets/img/screens/horizon-720.webp 720w" sizes="(min-width: 760px) 260px, 230px"><img src="/assets/img/screens/horizon-720.webp" width="720" height="1564" alt="Horizon screen: the sun's path over the real skyline, appearing at about 11:25 and going behind the ridge at about 14:00, with a draggable time band" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile night span-3" data-reveal style="--i:1">
+    <div class="tile-body">
+     <span class="kicker">Compass &amp; night <span class="pro-tag" title="Part of Vialta Pro">PRO</span></span>
+     <h3>An Alpine compass. A red screen for dark starts.</h3>
+     <p>True-north heading with your place, elevation and coordinates, and a red display that keeps your night vision.</p>
+    </div>
+    <div class="tile-media pair"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/compass-360.avif 360w, /assets/img/screens/compass-720.avif 720w" sizes="(min-width: 760px) 200px, 45vw"><source type="image/webp" srcset="/assets/img/screens/compass-360.webp 360w, /assets/img/screens/compass-720.webp 720w" sizes="(min-width: 760px) 200px, 45vw"><img src="/assets/img/screens/compass-720.webp" width="720" height="1564" alt="Alpine Compass showing 98 degrees east, true north, at Gornergrat above Zermatt, 3,089 m, with decimal coordinates and a Share button" loading="lazy" decoding="async"></picture></div><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/night-red-360.avif 360w, /assets/img/screens/night-red-720.avif 720w" sizes="(min-width: 760px) 200px, 45vw"><source type="image/webp" srcset="/assets/img/screens/night-red-360.webp 360w, /assets/img/screens/night-red-720.webp 720w" sizes="(min-width: 760px) 200px, 45vw"><img src="/assets/img/screens/night-red-720.webp" width="720" height="1564" alt="The main map in red light at night mode, with the whole interface in dark red" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+
+   <article class="tile wide flip span-6" data-reveal>
+    <div class="tile-body">
+     <span class="kicker">Maps &amp; layers</span>
+     <h3>Eight base maps. Live layers on top.</h3>
+     <p>Switch between Vialta's outdoor map, swisstopo maps, aerial imagery and winter maps, then add what matters today.</p>
+     <ul>
+      <li>Measured temperature, wind, gusts, precipitation, fresh snow and snow depth</li>
+      <li>Precipitation radar from MeteoSwiss <span class="pro-tag" title="Part of Vialta Pro">PRO</span></li>
+      <li>Mountain huts, drinking water, stations, cable cars, parking and more</li>
+      <li>A transparent ⓘ panel with every source and licence</li>
+     </ul>
+    </div>
+    <div class="tile-media pair"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/map-layers-360.avif 360w, /assets/img/screens/map-layers-720.avif 720w" sizes="(min-width: 760px) 200px, 45vw"><source type="image/webp" srcset="/assets/img/screens/map-layers-360.webp 360w, /assets/img/screens/map-layers-720.webp 720w" sizes="(min-width: 760px) 200px, 45vw"><img src="/assets/img/screens/map-layers-720.webp" width="720" height="1564" alt="Map Layers sheet with eight base maps: 3D Outdoor, Outdoor, swisstopo Base, National Map, swisstopo Imagery, swisstopo Light, swisstopo Winter and National Map Winter" loading="lazy" decoding="async"></picture></div><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/radar-360.avif 360w, /assets/img/screens/radar-720.avif 720w" sizes="(min-width: 760px) 200px, 45vw"><source type="image/webp" srcset="/assets/img/screens/radar-360.webp 360w, /assets/img/screens/radar-720.webp 720w" sizes="(min-width: 760px) 200px, 45vw"><img src="/assets/img/screens/radar-720.webp" width="720" height="1564" alt="Precipitation radar over the Jura with a timeline from 40 minutes ago and an intensity scale from 0.1 to 100 mm per hour" loading="lazy" decoding="async"></picture></div></div>
+   </article>
+  </div>
  </div>
 </section>
+
+<section id="activities" class="section" style="padding-top:0" aria-labelledby="activities-title">
+ <div class="wrap">
+  <div class="section-head" data-reveal>
+   <p class="eyebrow">Activities</p>
+   <h2 id="activities-title">Summer and winter. One map.</h2>
+   <p>Choose an activity and the map filters itself: official routes, signposted trails and seasonal networks across Switzerland, without leaving the map.</p>
+  </div>
+  <div class="seasons">
+   <div class="season" data-reveal style="--i:0">
+    <h3><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>Summer &amp; all season</h3>
+    <ul class="chips">
+     <li><i style="--c:#3e8e5a"></i>Hiking</li><li><i style="--c:#cc7a2c"></i>Cycling</li><li><i style="--c:#2f5ea8"></i>Mountain biking</li><li><i style="--c:#a23a6e"></i>Inline skating</li><li><i style="--c:#2a6f5c"></i>Accessible hiking</li><li><i style="--c:#2f7ea6"></i>Canoe</li><li><i style="--c:#8a3b22"></i>Canyoning</li>
+    </ul>
+    <p class="note">Hiking, cycling, MTB, skating, accessible and canoe routes from SchweizMobil; canyons from Switzerland Tourism.</p>
+   </div>
+   <div class="season" data-reveal style="--i:1">
+    <h3><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5"/><path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></svg>Winter</h3>
+    <ul class="chips">
+     <li><i style="--c:#3c64b1"></i>Winter hiking</li><li><i style="--c:#4b55c0"></i>Snowshoeing</li><li><i style="--c:#6440b0"></i>Alpine snowshoe tours</li><li><i style="--c:#2c6a86"></i>Ski touring</li><li><i style="--c:#2f6a3f"></i>Cross-country skiing</li><li><i style="--c:#a8352d"></i>Sledging</li>
+    </ul>
+    <p class="note">Winter activities except sledging are part of Vialta Pro. The avalanche bulletin and every safety feature stay free.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="safety" class="section safety" aria-labelledby="safety-heading">
+ <div class="wrap">
+  <div class="section-head" data-reveal>
+   <p class="eyebrow">Safety</p>
+   <h2 id="safety-heading">The mountain changes. Stay informed.</h2>
+   <p>Weather, avalanche information, trail closures and transport plans are decision aids, not guarantees of safety.</p>
+  </div>
+  <div class="safety-grid">
+   <div class="safety-card" data-reveal style="--i:0">
+    <h3>Help is one tap away</h3>
+    <ul class="sos-numbers">
+     <li><b>112</b><span>European emergency number</span></li>
+     <li><b>1414</b><span>Rega air rescue within Switzerland</span></li>
+     <li><b>144</b><span>Ambulance; mountain rescue in Valais</span></li>
+    </ul>
+    <p style="margin-top:16px">The SOS panel shows your position in WGS84 and Swiss LV95, ready to read out or share. Vialta opens your phone's dialer; it never calls rescue services for you.</p>
+    <p class="free-note">Safety features are always free</p>
+   </div>
+   <div class="safety-card" data-reveal style="--i:1">
+    <h3>Before you go</h3>
+    <ul>
+     <li>Mountain forecasts, SLF avalanche reports and official closures may be delayed or incomplete.</li>
+     <li>SOS information includes Swiss emergency numbers and coordinates; your phone must have coverage to place a call.</li>
+     <li>Always consult current official sources and assess conditions on site.</li>
+    </ul>
+    <p style="margin-top:16px"><a href="/terms/">Terms ↗</a></p>
+   </div>
+   <div class="safety-card" data-reveal style="--i:2">
+    <div class="safety-shots"><div class="phone phone-sm"><picture><source type="image/avif" srcset="/assets/img/screens/trail-closures-360.avif 360w, /assets/img/screens/trail-closures-720.avif 720w" sizes="(min-width: 900px) 160px, 40vw"><source type="image/webp" srcset="/assets/img/screens/trail-closures-360.webp 360w, /assets/img/screens/trail-closures-720.webp 720w" sizes="(min-width: 900px) 160px, 40vw"><img src="/assets/img/screens/trail-closures-720.webp" width="720" height="1564" alt="List of closed trail sections near the centre of Switzerland with official detours, reasons and dates" loading="lazy" decoding="async"></picture></div><div class="phone phone-sm"><picture><source type="image/avif" srcset="/assets/img/screens/forecast-official-360.avif 360w, /assets/img/screens/forecast-official-720.avif 720w" sizes="(min-width: 900px) 160px, 40vw"><source type="image/webp" srcset="/assets/img/screens/forecast-official-360.webp 360w, /assets/img/screens/forecast-official-720.webp 720w" sizes="(min-width: 900px) 160px, 40vw"><img src="/assets/img/screens/forecast-official-720.webp" width="720" height="1564" alt="MeteoSwiss local forecast for the coming days and the nearest station's measured temperature, wind and gusts" loading="lazy" decoding="async"></picture></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section privacy-band" aria-labelledby="privacy-title">
+ <div class="wrap">
+  <div data-reveal>
+   <p class="eyebrow">Privacy by design</p>
+   <h2 id="privacy-title">No account. No ads. Just the mountains.</h2>
+   <ul class="big-list">
+    <li>Your routes, GPS recordings, saved places, trip plans, offline maps and settings are stored only on your device.</li>
+    <li>Your GPS tracks are never sent to a server.</li>
+    <li>No analytics and no advertising.</li>
+   </ul>
+   <p style="margin-top:24px"><a href="/privacy/">Read the privacy policy</a></p>
+  </div>
+  <div class="phones" data-reveal style="--i:1"><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/privacy-360.avif 360w, /assets/img/screens/privacy-720.avif 720w" sizes="(min-width: 900px) 230px, 42vw"><source type="image/webp" srcset="/assets/img/screens/privacy-360.webp 360w, /assets/img/screens/privacy-720.webp 720w" sizes="(min-width: 900px) 230px, 42vw"><img src="/assets/img/screens/privacy-720.webp" width="720" height="1564" alt="Data and privacy settings: No account, no ads, no analytics, with what the app sends, the privacy policy link and Delete all local data" loading="lazy" decoding="async"></picture></div><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/route-via-alpina-360.avif 360w, /assets/img/screens/route-via-alpina-720.avif 720w" sizes="(min-width: 900px) 230px, 42vw"><source type="image/webp" srcset="/assets/img/screens/route-via-alpina-360.webp 360w, /assets/img/screens/route-via-alpina-720.webp 720w" sizes="(min-width: 900px) 230px, 42vw"><img src="/assets/img/screens/route-via-alpina-720.webp" width="720" height="1564" alt="Via Alpina route page with official SchweizMobil route details: 392 km, 20 stages, total ascent 22,252 m" loading="lazy" decoding="async"></picture></div></div>
+ </div>
+</section>
+
+<section id="screens" class="section gallery" style="padding-top:0" aria-labelledby="gallery" data-gallery>
+ <div class="wrap gallery-head" data-reveal>
+  <div class="section-head" style="margin-bottom:0">
+   <p class="eyebrow">App screens</p>
+   <h2 id="gallery">Inside Vialta</h2>
+   <p>Vialta 4 on iPhone, captured in December 2026. The Android app (Swiss Alpine Routes) has its own feature set.</p>
+  </div>
+  <div class="gallery-controls"><button class="icon-btn" type="button" data-dir="-1" hidden aria-label="Previous screens"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="icon-btn" type="button" data-dir="1" hidden aria-label="Next screens"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ </div>
+ <ul class="shots" tabindex="0" aria-label="App screens, scroll horizontally"><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/map-winter-360.avif 360w, /assets/img/screens/map-winter-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/map-winter-360.webp 360w, /assets/img/screens/map-winter-720.webp 720w" sizes="240px"><img src="/assets/img/screens/map-winter-720.webp" width="720" height="1564" alt="The main map in winter, with route counts across Switzerland and the Winter and Summer activity panel" loading="lazy" decoding="async"></picture></div><figcaption>Winter map with route clusters</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/explore-ski-touring-360.avif 360w, /assets/img/screens/explore-ski-touring-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/explore-ski-touring-360.webp 360w, /assets/img/screens/explore-ski-touring-720.webp 720w" sizes="240px"><img src="/assets/img/screens/explore-ski-touring-720.webp" width="720" height="1564" alt="Explore list of ski-touring routes with distance, ascent, time and grade, under an avalanche-terrain reminder" loading="lazy" decoding="async"></picture></div><figcaption>2,700+ ski tours</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/fly-along-360.avif 360w, /assets/img/screens/fly-along-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/fly-along-360.webp 360w, /assets/img/screens/fly-along-720.webp 720w" sizes="240px"><img src="/assets/img/screens/fly-along-720.webp" width="720" height="1564" alt="3D flight along a route above Belalp, with a stop button" loading="lazy" decoding="async"></picture></div><figcaption>Fly along the route</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/forecast-mountain-360.avif 360w, /assets/img/screens/forecast-mountain-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/forecast-mountain-360.webp 360w, /assets/img/screens/forecast-mountain-720.webp 720w" sizes="240px"><img src="/assets/img/screens/forecast-mountain-720.webp" width="720" height="1564" alt="Mountain forecast for 1,510 m with model signals, hourly cards and a 10-day outlook" loading="lazy" decoding="async"></picture></div><figcaption>Mountain forecast</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/trail-closures-360.avif 360w, /assets/img/screens/trail-closures-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/trail-closures-360.webp 360w, /assets/img/screens/trail-closures-720.webp 720w" sizes="240px"><img src="/assets/img/screens/trail-closures-720.webp" width="720" height="1564" alt="Map of official trail closures within 10 km, with numbered closed sections" loading="lazy" decoding="async"></picture></div><figcaption>Trail closures</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/forecast-official-360.avif 360w, /assets/img/screens/forecast-official-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/forecast-official-360.webp 360w, /assets/img/screens/forecast-official-720.webp 720w" sizes="240px"><img src="/assets/img/screens/forecast-official-720.webp" width="720" height="1564" alt="MeteoSwiss daily forecast and the nearest station's current measurements" loading="lazy" decoding="async"></picture></div><figcaption>MeteoSwiss forecast</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/route-card-360.avif 360w, /assets/img/screens/route-card-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/route-card-360.webp 360w, /assets/img/screens/route-card-720.webp 720w" sizes="240px"><img src="/assets/img/screens/route-card-720.webp" width="720" height="1564" alt="Route card for a hike near Riffelalp with distance, time, ascent and a Start button" loading="lazy" decoding="async"></picture></div><figcaption>Route card on the map</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/weather-horizon-360.avif 360w, /assets/img/screens/weather-horizon-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/weather-horizon-360.webp 360w, /assets/img/screens/weather-horizon-720.webp 720w" sizes="240px"><img src="/assets/img/screens/weather-horizon-720.webp" width="720" height="1564" alt="Weather card with temperature, wind and the Horizon sun band for the selected place" loading="lazy" decoding="async"></picture></div><figcaption>Weather and Horizon</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/voice-settings-360.avif 360w, /assets/img/screens/voice-settings-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/voice-settings-360.webp 360w, /assets/img/screens/voice-settings-720.webp 720w" sizes="240px"><img src="/assets/img/screens/voice-settings-720.webp" width="720" height="1564" alt="Settings for voice guidance, background recording and official warning notifications" loading="lazy" decoding="async"></picture></div><figcaption>Voice guidance</figcaption></figure></li><li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/screens/settings-languages-360.avif 360w, /assets/img/screens/settings-languages-720.avif 720w" sizes="240px"><source type="image/webp" srcset="/assets/img/screens/settings-languages-360.webp 360w, /assets/img/screens/settings-languages-720.webp 720w" sizes="240px"><img src="/assets/img/screens/settings-languages-720.webp" width="720" height="1564" alt="Settings with the preferred activity and the language list: English, Deutsch, Français, Italiano, Türkçe" loading="lazy" decoding="async"></picture></div><figcaption>Five languages</figcaption></figure></li></ul>
+</section>
+
+<section id="pro" class="section" style="padding-top:0" aria-labelledby="pro-title">
+ <div class="wrap">
+  <div class="section-head" data-reveal>
+   <p class="eyebrow">Free and Pro</p>
+   <h2 id="pro-title">Free to explore. Pro when you go further.</h2>
+   <p>Vialta is free to download. Maps, routes, recording and every safety feature are free. Vialta Pro is an optional upgrade on iPhone.</p>
+  </div>
+  <div class="plans">
+   <div class="plan" data-reveal style="--i:0">
+    <h3>Free</h3>
+    <p>Everything you need for a day out, without an account.</p>
+    <ul>
+     <li>The Swiss outdoor map, search and route clusters</li>
+     <li>Explore and official route pages</li>
+     <li>Route planning, up to three plans a day</li>
+     <li>GPS recording and following a route on the map</li>
+     <li>My Routes, and GPX of your own recordings</li>
+     <li>Summer activities and sledging</li>
+     <li>SOS, the avalanche bulletin, official warnings, closures and the MeteoSwiss forecast</li>
+    </ul>
+   </div>
+   <div class="plan pro" data-reveal style="--i:1">
+    <h3>Vialta Pro <span class="pro-tag">PRO</span></h3>
+    <p>For longer days, winter tours and the extra detail.</p>
+    <ul>
+     <li>Trip Planner by public transport</li>
+     <li>Unlimited route planning</li>
+     <li>Voice navigation</li>
+     <li>New offline map downloads</li>
+     <li>Hourly and 10-day mountain forecast</li>
+     <li>Precipitation radar</li>
+     <li>3D map, 3D terrain and fly-along</li>
+     <li>Horizon and the Alpine Compass</li>
+     <li>Red light at night</li>
+     <li>Winter activities except sledging</li>
+     <li>GPX import and route export</li>
+     <li>Explore filters</li>
+    </ul>
+    <p class="fine">Vialta Pro is offered on iPhone with yearly, monthly and three-year plans. Prices and terms are shown in the App Store before you buy. Areas you have already downloaded stay usable without Pro.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="download" class="section" style="padding-top:0" aria-labelledby="availability-heading">
+ <div class="wrap">
+  <div class="cta" data-reveal>
+   <h2 id="availability-heading">Explore with confidence</h2>
+   <p>Vialta is the new iOS name, with Swiss Alpine Routes as its subtitle. Android may still use the earlier store name. The iPhone app is available in English, Deutsch, Français, Italiano and Türkçe; Android offers English and Turkish. Check the iOS and Android listings below.</p>
+   <div class="store-row"><a class="store" href="https://apps.apple.com/app/id6836426455" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg><span><small>For iPhone</small><strong>App Store</strong></span><span class="visually-hidden"> (opens in a new tab)</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.bulentimat.isvicrerotam" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg><span><small>For Android</small><strong>Google Play</strong></span><span class="visually-hidden"> (opens in a new tab)</span></a></div>
+   <p class="note" style="margin-top:16px">Store availability and version rollout may vary by country and platform.</p>
+   <p class="small-links"><a href="/support/">Support &amp; FAQ</a> · <a href="/about/">Data sources &amp; credits</a> · <a href="/contact/">Contact</a></p>
+  </div>
+ </div>
+</section>
+
 </main>
-<footer class="site-footer"><div class="wrap">
+<footer class="site-footer">
+<div class="wrap">
  <div class="cols">
-  <div><a class="brand" href="/"><img src="/assets/vialta-app-icon.png" alt="" width="34" height="34">Vialta</a><p>An independent Swiss outdoor app for maps, hiking, cycling, MTB, destinations and mountain conditions.</p><p>Not affiliated with swisstopo, SchweizMobil, SBB, MeteoSwiss, SLF, Rega or any Swiss public agency.</p></div>
+  <div><a class="brand" href="/"><img src="/assets/img/icons/icon-128.webp" alt="" width="34" height="34" loading="lazy">Vialta</a>
+   <p>An independent Swiss outdoor app for maps, hiking, cycling, MTB, destinations and mountain conditions.</p>
+   <p>Not affiliated with swisstopo, SchweizMobil, SBB, MeteoSwiss, SLF, Rega or any Swiss public agency.</p></div>
   <div><strong>App</strong><ul><li><a href="#features">Features</a></li><li><a href="#screens">App screens</a></li><li><a href="/support/">Support &amp; FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></div>
   <div><strong>Legal</strong><ul><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/about/">About &amp; data sources</a></li></ul></div>
  </div>
  <p class="small">© 2026 Bülent İmat. Map data © swisstopo. Hero photograph: public domain (Alps, Wikimedia Commons).</p>
-</div></footer>
-</body></html>
+</div>
+</footer>
+</body>
+</html>
