@@ -39,4 +39,17 @@ python3 tools/prepare-images.py <ekran-görüntüsü-klasörü> <uygulama-ikonu.
 
 Betik durum çubuğunu temizler (9:41), pusula ekranındaki konumu sabit bir İsviçre noktasıyla (Gornergrat, Zermatt) değiştirir ve tüm boyutları üretir.
 
+Uygulamanın giriş (onboarding) çizimleri için:
+
+```
+python3 tools/prepare-onboarding.py <onboarding-klasörü>
+```
+
+Klasörde `hiker.png` ve her kart için bir ekran görüntüsü bulunur (`today`, `plan`, `offline`, `weather`, `compass`, `flyover`, `watch`, `devices`, `safety`). Çıktı: `assets/img/onboarding/`.
+
+## Etkileşim
+
+- Vialta Pro turu ve mevsim seçici: klavyeyle kullanılabilen ARIA sekmeleri (ok tuşları, Home, End). JavaScript yoksa tüm paneller alt alta görünür.
+- Sayılar görünür olunca sayarak artar; telefon görselleri imlece doğru hafifçe eğilir; kartlarda imleci izleyen yumuşak bir ışık vardır. Hepsi `prefers-reduced-motion` ile kapanır, dokunmatik ekranlarda eğilme ve ışık yoktur.
+
 **Geçiş notu:** iOS adı Vialta, alt başlığı Swiss Alpine Routes. Android önceki mağaza adını kullanabilir. Eski e-posta adresleri yeni posta kutuları doğrulanana kadar korunmuştur. Swizzonic DNS panelinden `vialta.ch` için kayıtları ayarlayın.
