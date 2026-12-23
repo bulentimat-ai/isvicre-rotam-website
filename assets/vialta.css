@@ -220,6 +220,9 @@ ul { padding-left: 1.2em; }
 .store.dark { background: var(--ink); color: #fff; }
 .store.dark small { color: rgba(255, 255, 255, 0.72); }
 .store.dark:hover { color: #fff; }
+/* Before the release: says so and leads nowhere. */
+.store-soon, .store-soon:hover { box-shadow: var(--shadow-1); }
+.store-soon:active { transform: none; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; color: #fff; background: var(--tanne-900); overflow: hidden; isolation: isolate; }
